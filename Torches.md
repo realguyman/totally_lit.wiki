@@ -1,0 +1,1 @@
+Torches are capable of being ignited through many methods, making them ideal for adventuring in wet terrain. They also extinguish over time and during the rain.
