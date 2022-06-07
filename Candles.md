@@ -1,0 +1,1 @@
+They'll extinguish in the rain and over time.
