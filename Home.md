@@ -33,7 +33,7 @@ No, I wrote all of the code and made all of textures myself. No copy-pasta here.
 
 Yes. You don't need to worry about any permissions or licensing issues, just considering crediting me.
 
-### Where do I report bugs?
+### Where do I report bugs or incompatibilities with other mods?
 
 Report them on the [issue tracker](https://github.com/realguyman/totally_lit/issues/new).
 
