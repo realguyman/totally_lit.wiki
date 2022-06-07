@@ -40,3 +40,7 @@ Report them on the [issue tracker](https://github.com/realguyman/totally_lit/iss
 ### Where do I suggest features?
 
 [Open a GitHub discussion](https://github.com/realguyman/totally_lit/discussions/new?category=ideas) in the Ideas category.
+
+### I have a question that isn't answered here, where can I ask you something?
+
+[Open a GitHub discussion](https://github.com/realguyman/totally_lit/discussions/new?category=q-a) in the Q&A category.
