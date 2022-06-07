@@ -1,0 +1,1 @@
+While they extinguish over time, and can extinguish in the rain, it is a rather unpolished feature.
