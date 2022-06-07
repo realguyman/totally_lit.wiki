@@ -37,7 +37,7 @@ Yes. You don't need to worry about any permissions or licensing issues, just con
 
 Report them on the [issue tracker](https://github.com/realguyman/totally_lit/issues/new).
 
-### Where do I suggest features?
+### Where do I suggest features or integrations with other mods?
 
 [Open a GitHub discussion](https://github.com/realguyman/totally_lit/discussions/new?category=ideas) in the Ideas category.
 
