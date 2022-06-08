@@ -1,4 +1,4 @@
-Some of Minecraft's light sources will extinguish under various conditions. **Campfires**, **candles**, **jack o'lanterns**, **lanterns**, and **torches** are all unlit and extinguish over time by default. No longer can you simply jump into water without extinguishing some of your light sources.
+Some of Minecraft's light sources will extinguish under various conditions.
 
 ## Features
 
