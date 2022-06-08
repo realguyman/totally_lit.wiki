@@ -33,7 +33,7 @@ No, I currently have no plans to. Other developers can do it.
 
 ### Why don't items extinguish over time in inventories?
 
-I have yet to find a method to do so without creating an unpleasant experience. For example: [Hardcore Torches](https://modrinth.com/mod/hardcore-torches) (a similar mod) fills your inventory with stacks of single torches, preventing players from carrying much in their inventory.
+I have yet to find a method to do so without creating an unpleasant experience. For example: [Hardcore Torches](https://modrinth.com/mod/hardcore-torches) (a similar mod) fills your inventory with stacks of single torches, preventing players from carrying much in their inventory. This is because of NBT data being different for each torch (the time a torch has spent burning).
 
 ### What's the difference between this mod and [Fading](https://modrinth.com/mod/fading)?
 
