@@ -7,7 +7,6 @@ If you haven't already, please read the [FAQ section](https://github.com/realguy
 - [Fabric Loader](https://fabricmc.net/use/installer/)
 - [Fabric API](https://modrinth.com/mod/fabric-api)
 - [Cloth Config API](https://modrinth.com/mod/cloth-config)
-- [Mod Menu](https://modrinth.com/mod/modmenu) (optional, but highly recommended)
 
 ## Downloads
 
