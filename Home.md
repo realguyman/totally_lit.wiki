@@ -8,7 +8,7 @@ Some of Minecraft's light sources will extinguish under various conditions. **Ca
 - Wading, swimming, fully submerging in water, or getting rained on can cause jack o'lanterns, lanterns, and torches to extinguish.
 - Configurable through files or an easy-to-use menu provided by integration with [Mod Menu](https://modrinth.com/mod/modmenu).
 - API for other mod authors to easily add support for Totally Lit.
-- Mid/late game lanterns and torches which are waterproof and never die out.
+- Glowstone lanterns and torches for mid/late-game which are waterproof and never die out.
 
 ## Installation
 
