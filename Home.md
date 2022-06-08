@@ -8,7 +8,7 @@ Drop the appropriate `totally_lit-*.jar` into your Minecraft's `mods` folder.
 
 ### Requirements
 
-- [Fabric Loader](https://fabricmc.net/use/installer/)
+- [Fabric Loader](https://fabricmc.net/)
 - [Fabric API](https://modrinth.com/mod/fabric-api)
 - [Cloth Config API](https://modrinth.com/mod/cloth-config)
 
