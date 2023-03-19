@@ -1,5 +1,14 @@
 Some of Minecraft's light sources will extinguish under various conditions.
 
+## Goals & Design Choices
+
+The aim of Totally Lit is to fit into Minecraft's lore as closely as possible. Extinguishing light sources provide a more difficult early game experience, while encouraging players to obtain magical or powered light sources.
+
+Other goals:
+- Provide vigorous testing methods to prevent bugs getting published.
+- Integrate with mods to provide the best user experience, such as Mod Menu, REI/JEI/EMI, and PatchOuli.
+- Expose an API for modders to add support for.
+
 ## Features
 
 - Candles and torches will extinguish when rained on.
