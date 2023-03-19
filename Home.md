@@ -29,7 +29,7 @@ Officially available at [GitHub](https://github.com/realguyman/totally_lit/relea
 
 ### Will you port Totally Lit to Forge?
 
-No, I currently have no plans to. Other developers can do it.
+Consider using [Realistic Torches](https://www.curseforge.com/minecraft/mc-mods/realistic-torches), because I have no plans to develop or maintain a port for Forge.
 
 ### Why don't items extinguish over time in inventories?
 
