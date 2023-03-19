@@ -34,6 +34,10 @@ Drop the appropriate `totally_lit-*.jar` into your Minecraft's `mods` folder.
 
 Officially available at [GitHub](https://github.com/realguyman/totally_lit/releases), [Modrinth](https://modrinth.com/mod/totally-lit), and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/totally-lit).
 
+## Known Issues
+
+You can find all problems and proposals on GitHub's [issue tracker](https://github.com/realguyman/totally_lit/issues).
+
 ## FAQ
 
 ### Will you port Totally Lit to Forge?
