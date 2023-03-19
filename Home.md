@@ -34,6 +34,10 @@ Drop the appropriate `totally_lit-*.jar` into your Minecraft's `mods` folder.
 
 Officially available at [GitHub](https://github.com/realguyman/totally_lit/releases), [Modrinth](https://modrinth.com/mod/totally-lit), and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/totally-lit).
 
+## Supported Versions
+
+Currently only the latest version of Totally Lit is supported, which targets the latest version of Minecraft. Once Totally Lit has left the development stage (`0.x.x`) into stable stage (`1.x.x`) multiple versions of Minecraft (E.g. 1.16.5, 1.18.2, 1.19.4, ...) will be supported.
+
 ## Known Issues
 
 You can find all problems and proposals on GitHub's [issue tracker](https://github.com/realguyman/totally_lit/issues).
