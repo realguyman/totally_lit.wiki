@@ -42,6 +42,13 @@ Currently only the latest version of Totally Lit is supported, which targets the
 
 You can find all problems and proposals on GitHub's [issue tracker](https://github.com/realguyman/totally_lit/issues).
 
+## Compatibility
+
+[Lithium](https://modrinth.com/mod/lithium) is compatible, but campfires will not function properly without disabling the optimizations for campfires (specifically *lit campfires*). Please modify your `lithium.properties` config file:
+```
+mixin.world.block_entity_ticking.sleeping.campfire=false
+```
+
 ## FAQ
 
 ### Will you port Totally Lit to Forge?
