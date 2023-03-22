@@ -2,7 +2,7 @@ Some of Minecraft's light sources will extinguish under various conditions.
 
 ## Goals & Design Choices
 
-The aim of Totally Lit is to fit into Minecraft's lore as closely as possible. Extinguishing light sources provide a more difficult early game experience, while encouraging players to obtain magical or powered light sources.
+Totally Lit is designed to fit into Minecraft's lore as closely as possible, while providing a more challenging early game experience and encouraging players to use powered, magical, and bioluminescent light sources.
 
 Other goals:
 - Provide vigorous testing methods to prevent bugs getting published.
@@ -44,7 +44,7 @@ You can find all problems and proposals on GitHub's [issue tracker](https://gith
 
 ## Compatibility
 
-[Lithium](https://modrinth.com/mod/lithium) is compatible, but campfires will not function properly without disabling the optimizations for campfires (specifically *lit campfires*). Please modify your `lithium.properties` config file:
+[Lithium](https://modrinth.com/mod/lithium) is compatible, but campfires will not function properly without disabling the optimizations for campfires. Ensure `lithium.properties` config file contains the following:
 ```
 mixin.world.block_entity_ticking.sleeping.campfire=false
 ```
