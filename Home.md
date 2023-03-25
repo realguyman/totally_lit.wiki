@@ -6,7 +6,7 @@ Totally Lit is designed to fit into Minecraft's lore as closely as possible, whi
 
 Other goals:
 - Provide vigorous testing methods to prevent bugs getting published.
-- Integrate with mods to provide the best user experience, such as Mod Menu, REI/JEI/EMI, and PatchOuli.
+- Integrate with mods to provide the best user experience, such as Mod Menu, REI/JEI/EMI, and Patchouli.
 - Expose an API for modders to add support for.
 
 ## Features
