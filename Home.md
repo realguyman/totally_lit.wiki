@@ -44,10 +44,14 @@ You can find all problems and proposals on GitHub's [issue tracker](https://gith
 
 ## Compatibility
 
-[Lithium](https://modrinth.com/mod/lithium) is compatible, but campfires will not function properly without disabling the optimizations for campfires. Ensure `lithium.properties` config file contains the following:
+### [Lithium](https://modrinth.com/mod/lithium)
+
+Campfires will not function properly without disabling the optimizations for campfires. Ensure `lithium.properties` config file contains the following:
 ```
 mixin.world.block_entity_ticking.sleeping.campfire=false
 ```
+
+**NOTE:** No longer needed as of 0.13.1, which includes the override to fix the campfire functionality.
 
 ## FAQ
 
