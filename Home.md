@@ -32,7 +32,7 @@ Drop the appropriate `totally_lit-*.jar` into your Minecraft's `mods` folder.
 
 ### Downloads
 
-Officially available at [GitHub](https://github.com/realguyman/totally_lit/releases), [Modrinth](https://modrinth.com/mod/totally-lit), and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/totally-lit).
+Officially available at [GitHub](https://github.com/realguyman/totally_lit/releases) and [Modrinth](https://modrinth.com/mod/totally-lit).
 
 ## Supported Versions
 
