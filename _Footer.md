@@ -1,3 +1,0 @@
-- [Discord](https://discord.gg/JkEe8aMJUD)
-- [Modrinth](https://modrinth.com/mod/totally-lit)
-- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/totally-lit)
