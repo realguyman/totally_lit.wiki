@@ -1,3 +1,5 @@
+![](https://cdn.modrinth.com/data/hbKDMT6l/images/35f50553a0aa8b2382585227b402547e6db24bd3.png)
+
 Some of Minecraft's light sources will extinguish under various conditions.
 
 ## Design Choices & Goals
