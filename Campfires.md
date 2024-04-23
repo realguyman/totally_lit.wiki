@@ -1,1 +1,0 @@
-Campfires will extinguish over time, and *rarely* during the rain. These settings are configurable through files, or the settings page in Mod Menu.
