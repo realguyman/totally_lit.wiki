@@ -1,13 +1,13 @@
 Some of Minecraft's light sources will extinguish under various conditions.
 
-## Goals & Design Choices
+## Design Choices & Goals
 
-Totally Lit is designed to fit into Minecraft's lore as closely as possible, while providing a more challenging early game experience and encouraging players to use powered, magical, and bioluminescent light sources.
+Totally Lit is designed to fit into Minecraft's lore as closely as possible, while providing a more challenging early game experience and encouraging players to use powered, magical, and bio-luminescence light sources.
 
 Other goals:
 - Provide vigorous testing methods to prevent bugs from getting published.
 - Integrate with mods to provide the best user experience, such as Mod Menu, REI/JEI/EMI, and Patchouli.
-- Expose APIs for modders to add extinguishable light sources.
+- Expose APIs for developers to add support for their light sources.
 
 ## Features
 
