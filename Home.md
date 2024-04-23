@@ -38,10 +38,6 @@ Officially available at [GitHub](https://github.com/realguyman/totally_lit/relea
 
 Currently only the latest version of Totally Lit is supported, which targets the latest version of Minecraft. Once Totally Lit has left the development stage (`0.x.x`) into stable stage (`1.x.x`) multiple versions of Minecraft (E.g. 1.16.5, 1.18.2, 1.19.4, ...) will be supported.
 
-## Known Issues
-
-You can find all problems and proposals on GitHub's [issue tracker](https://github.com/realguyman/totally_lit/issues).
-
 ## Compatibility
 
 ### [Lithium](https://modrinth.com/mod/lithium)
