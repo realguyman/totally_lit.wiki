@@ -55,25 +55,13 @@ mixin.world.block_entity_ticking.sleeping.campfire=false
 
 ## FAQ
 
-### Will you port Totally Lit to Forge?
-
-Consider using [Realistic Torches](https://www.curseforge.com/minecraft/mc-mods/realistic-torches), because I have no plans to develop or maintain a port for Forge.
-
-### Why don't items extinguish over time in inventories?
-
-I have yet to find a method to do so without creating an unpleasant experience. For example: [Hardcore Torches](https://modrinth.com/mod/hardcore-torches) (a similar mod) fills your inventory with stacks of single torches, preventing players from carrying much in their inventory. This is because of NBT data being different for each torch (the time a torch has spent burning).
-
-### What's the difference between this mod and [Fading](https://modrinth.com/mod/fading)?
-
-Fading is no longer maintained or updated, and it does not have nearly as many features as Totally Lit does.
-
-### Did you copy Fading or Hardcore Torches?
-
-No copy-pasta here. I wrote all of the code and made the textures myself.
-
 ### Can I put your mod in my modpack?
 
 Yes.
+
+### Will you port Totally Lit to Forge or NeoForge?
+
+Consider using [Realistic Torches](https://www.curseforge.com/minecraft/mc-mods/realistic-torches), because I have no plans to develop or maintain a port for Forge, _for the time being_.
 
 ### Where do I report bugs or incompatibilities with other mods?
 
