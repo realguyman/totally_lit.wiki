@@ -1,1 +1,0 @@
-Minecraft's lanterns will now extinguish over time. By default they are immune to rainfall, but will immediately extinguish when placed or thrown into bodies of water.
