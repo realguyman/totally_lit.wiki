@@ -51,6 +51,10 @@ mixin.world.block_entity_ticking.sleeping.campfire=false
 
 **NOTE:** No longer needed as of 0.13.1, which includes the override to fix the campfire functionality.
 
+### [Hardcore Torches](https://www.curseforge.com/minecraft/mc-mods/hardcore-torches)
+
+Pick one. Totally Lit will not load with Hardcore Torches installed, and I will provide no support. Both mods fundamentally modify the same things in similar ways, so I do not want the headache of supporting both.
+
 ## FAQ
 
 ### Can I put your mod in my modpack?
