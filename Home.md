@@ -57,7 +57,7 @@ Pick one. Totally Lit will not load with Hardcore Torches installed, and I will 
 
 ## FAQ
 
-### Can I put your mod in my modpack?
+### May I put your mod in my modpack?
 
 Yes.
 
