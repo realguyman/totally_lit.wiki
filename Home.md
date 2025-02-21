@@ -60,7 +60,7 @@ The project implements automated tests using Minecraft's gametest framework to h
 
 ### 🧩 Integration
 
-An easy to use API is available for developers to integrate Totally Lit with other mods that add torches, lanterns, and jack o' lanterns.
+An easy to use API is available for developers to integrate support for Totally Lit with other mods that add torches, lanterns, and jack o' lanterns. Need help? Take a look at the [Developers wiki page](https://github.com/realguyman/totally_lit/wiki/Developers) for documentation and guides on integrating with mods, datapacks, and resourcepacks.
 
 ### 🫂 Community
 
