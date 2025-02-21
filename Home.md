@@ -1,26 +1,3 @@
-![](https://cdn.modrinth.com/data/hbKDMT6l/images/35f50553a0aa8b2382585227b402547e6db24bd3.png)
-
-Some of Minecraft's light sources will extinguish under various conditions.
-
-## Design Choices & Goals
-
-Totally Lit is designed to fit into Minecraft's lore as closely as possible, while providing a more challenging early game experience and encouraging players to use powered, magical, and bio-luminescence light sources.
-
-Other goals:
-- Provide vigorous testing methods to prevent bugs from getting published.
-- Integrate with mods to provide the best user experience, such as Mod Menu, REI/JEI/EMI, and Patchouli.
-- Expose APIs for developers to add support for their light sources.
-
-## Features
-
-- Candles and torches will extinguish when rained on.
-- Campfires, candles, jack o'lanterns, lanterns, and torches will extinguish over time.
-- Bring unlit torches to life during your adventures with fire, lava (flowing, standing, or even in a cauldron!), or flint and steel.
-- Wading, swimming, fully submerging in water, or getting rained on can cause jack o'lanterns, lanterns, and torches to extinguish.
-- Configurable through files or an easy-to-use menu provided by integration with [Mod Menu](https://modrinth.com/mod/modmenu).
-- API for other mod authors to easily add support for Totally Lit.
-- Glowstone lanterns and torches for mid/late-game which are waterproof and never die out.
-
 ## Installation
 
 Drop the appropriate `totally_lit-*.jar` into your Minecraft's `mods` folder.
@@ -31,39 +8,69 @@ Drop the appropriate `totally_lit-*.jar` into your Minecraft's `mods` folder.
 - [Fabric API](https://modrinth.com/mod/fabric-api)
 - [owo-lib](https://modrinth.com/mod/owo-lib)
 - [Mod Menu](https://modrinth.com/mod/modmenu) (optional, for GUI settings menu)
+- **MUST be installed on both client(s) and server(s).**
 
 ### Downloads
 
-Officially available at [CurseForge](https://www.curseforge.com/minecraft/mc-mods/totally-lit/files/all?page=1&pageSize=20), [Modrinth](https://modrinth.com/mod/totally-lit/versions), and [GitHub](https://github.com/realguyman/totally_lit/releases).
+Officially available at [CurseForge](https://www.curseforge.com/minecraft/mc-mods/totally-lit), [Modrinth](https://modrinth.com/mod/totally-lit), and [GitHub](https://github.com/realguyman/totally_lit).
 
-## Supported Versions
+## Support Policy
 
-Currently only the latest version of Totally Lit is supported, which targets the latest version of Minecraft. Once Totally Lit has left the development stage (`0.x.x`) into stable stage (`1.x.x`) multiple versions of Minecraft (E.g. 1.16.5, 1.18.2, 1.19.4, ...) will be supported.
+Minecraft        | Fabric                          | NeoForge
+---              | ---                             | ---
+1.21.4           | ✅ Supported                    | 🚫 Unavailable
+1.21.2 - 1.21.3  | ⚠️ Deprecated                   | 🚫 Unavailable
+1.21.1           | ✅ Supported                    | 🚫 Unavailable
+1.20.2 - 1.21.0  | ⚠️ Deprecated                   | 🚫 Unavailable
+1.20.1           | ❄️ Long-Term Support (LTS)      | 🚫 Unavailable
+1.19.3 - 1.20.0  | ⚠️ Deprecated                   | 🚫 Unavailable
+1.19.2           | ❄️ Long-Term Support (LTS)      | 🚫 Unavailable
+older            | ⚠️ Deprecated OR 🚫 Unavailable | 🚫 Unavailable
+
+### ✅ Supported
+
+Officially supported; will receive updates for new features, improvements, and fixes.
+
+### ❄️ Long-Term Support (LTS)
+Officially supported; will only receive updates for fixes.
+
+### ⚠️ Deprecated
+Officially not supported; will not receive updates.
+
+### 🚫 Unavailable
+There are no downloads available for these versions.
 
 ## Compatibility
 
-### [Lithium](https://modrinth.com/mod/lithium)
-
-Campfires will not function properly without disabling the optimizations for campfires. Ensure `lithium.properties` config file contains the following:
-```
-mixin.world.block_entity_ticking.sleeping.campfire=false
-```
-
-**NOTE:** No longer needed as of 0.13.1, which includes the override to fix the campfire functionality.
-
 ### [Hardcore Torches](https://www.curseforge.com/minecraft/mc-mods/hardcore-torches)
 
-Pick one. Totally Lit will not load with Hardcore Torches installed, and I will provide no support. Both mods fundamentally modify the same things in similar ways, so I do not want the headache of supporting both.
+*Pick one.* No support is provided for launching or otherwise playing with Hardcore Torches and Totally Lit installed.
+
+## Design Choices
+
+Totally Lit is designed to fit into Minecraft's lore as closely as possible, while providing a more challenging early game experience and encouraging players to use powered, magical, and bio-luminescence light sources.
+
+### Stability
+
+The project implements automated tests using Minecraft's gametest framework to help prevent bugs from sneaking into releases. Over time more and more tests will be implemented to increase stability. In addition to gametests, the project also uses Fabric API's data generation for JSON files to help prevent broken blockstates, models, etc. This allows for quicker updates and porting to newer and older versions of Minecraft with confidence of stability.
+
+### Integration
+
+An easy to use API is available for developers to integrate Totally Lit with other mods that add torches, lanterns, and jack o' lanterns.
+
+### Community
+
+Released under [GNU Lesser General Public License v3.0 or later](https://spdx.org/licenses/LGPL-3.0-or-later.html), allowing for other developers to pick up the project while forcing them to keep the project open source for the betterment of the Minecraft community.
 
 ## FAQ
 
 ### May I put your mod in my modpack?
 
-Yes.
+Yes, you do not need to ask me; Totally Lit is made for the community, and *always* will be.
 
 ### Will you port Totally Lit to Forge or NeoForge?
 
-Consider using [Realistic Torches](https://www.curseforge.com/minecraft/mc-mods/realistic-torches), because I have no plans to develop or maintain a port for Forge, _for the time being_.
+Consider using [Realistic Torches](https://www.curseforge.com/minecraft/mc-mods/realistic-torches), because I have no plans to develop or maintain a port for Forge or NeoForge, *for the time being*.
 
 ### Where do I report bugs or incompatibilities with other mods?
 
