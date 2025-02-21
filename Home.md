@@ -1,5 +1,3 @@
-![Totally Lit](https://cdn.modrinth.com/data/hbKDMT6l/images/7d1782940f24332ecb396c2272f8c10da115b726.png)
-
 ## 🛠️ Installation
 
 Drop the appropriate `totally_lit-*.jar` into your Minecraft's `mods` folder.
