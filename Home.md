@@ -52,6 +52,8 @@ Should work with most mods that don't modify torches, lanterns, campfires, candl
 
 Totally Lit is designed to fit into Minecraft's lore as closely as possible, while providing a more challenging early game experience and encouraging players to use powered, magical, and bio-luminescence light sources. Does not replace Minecraft's torches, lanterns, jack o' lanterns, candles, or campfires to maintain maximum compatibility with mods, resourcepacks, and datapacks.
 
+**NOTE:** Still requires overwriting the recipes for torches, lanterns, and jack o' lanterns even though advancements, blockstates, models, and textures are left alone. *Should* be a non-issue as most mods don't modify these recipes.
+
 ### 🪨 Stability
 
 The project implements automated tests using Minecraft's gametest framework to help prevent bugs from sneaking into releases. Over time more and more tests will be implemented to increase stability. In addition to gametests, the project also uses Fabric API's data generation for JSON files to help prevent broken blockstates, models, etc. This allows for quicker updates and porting to newer and older versions of Minecraft with confidence of stability.
