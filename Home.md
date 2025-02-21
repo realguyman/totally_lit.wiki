@@ -46,7 +46,7 @@ There are no downloads available for these versions.
 
 *Pick one.* No support is provided for launching or otherwise playing with Hardcore Torches and Totally Lit installed.
 
-## Design Choices
+## 💭 Design Choices
 
 Totally Lit is designed to fit into Minecraft's lore as closely as possible, while providing a more challenging early game experience and encouraging players to use powered, magical, and bio-luminescence light sources.
 
