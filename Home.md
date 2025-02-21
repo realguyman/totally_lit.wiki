@@ -1,8 +1,8 @@
-## Installation
+## 🛠️ Installation
 
 Drop the appropriate `totally_lit-*.jar` into your Minecraft's `mods` folder.
 
-### Requirements
+### 📦 Requirements
 
 - [Fabric Loader](https://fabricmc.net/)
 - [Fabric API](https://modrinth.com/mod/fabric-api)
@@ -10,11 +10,11 @@ Drop the appropriate `totally_lit-*.jar` into your Minecraft's `mods` folder.
 - [Mod Menu](https://modrinth.com/mod/modmenu) (optional, for GUI settings menu)
 - **MUST be installed on both client(s) and server(s).**
 
-### Downloads
+### 📥 Downloads
 
 Officially available at [CurseForge](https://www.curseforge.com/minecraft/mc-mods/totally-lit), [Modrinth](https://modrinth.com/mod/totally-lit), and [GitHub](https://github.com/realguyman/totally_lit).
 
-## Support Policy
+## 🚀 Support Policy
 
 Minecraft        | Fabric                          | NeoForge
 ---              | ---                             | ---
@@ -40,7 +40,7 @@ Officially not supported; will not receive updates.
 ### 🚫 Unavailable
 There are no downloads available for these versions.
 
-## Compatibility
+## ⛔ Compatibility
 
 ### [Hardcore Torches](https://www.curseforge.com/minecraft/mc-mods/hardcore-torches)
 
@@ -50,19 +50,19 @@ There are no downloads available for these versions.
 
 Totally Lit is designed to fit into Minecraft's lore as closely as possible, while providing a more challenging early game experience and encouraging players to use powered, magical, and bio-luminescence light sources.
 
-### Stability
+### 🪨 Stability
 
 The project implements automated tests using Minecraft's gametest framework to help prevent bugs from sneaking into releases. Over time more and more tests will be implemented to increase stability. In addition to gametests, the project also uses Fabric API's data generation for JSON files to help prevent broken blockstates, models, etc. This allows for quicker updates and porting to newer and older versions of Minecraft with confidence of stability.
 
-### Integration
+### 🧩 Integration
 
 An easy to use API is available for developers to integrate Totally Lit with other mods that add torches, lanterns, and jack o' lanterns.
 
-### Community
+### 🫂 Community
 
 Released under [GNU Lesser General Public License v3.0 or later](https://spdx.org/licenses/LGPL-3.0-or-later.html), allowing for other developers to pick up the project while forcing them to keep the project open source for the betterment of the Minecraft community.
 
-## FAQ
+## 💬 FAQ
 
 ### May I put your mod in my modpack?
 
