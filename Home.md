@@ -42,6 +42,8 @@ There are no downloads available for these versions.
 
 ## ⛔ Compatibility
 
+Should work with most mods that don't modify torches, lanterns, campfires, candles, and jack o' lanterns in an intrusive way.
+
 ### [Hardcore Torches](https://www.curseforge.com/minecraft/mc-mods/hardcore-torches)
 
 *Pick one.* No support is provided for launching or otherwise playing with Hardcore Torches and Totally Lit installed.
