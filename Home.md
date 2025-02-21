@@ -50,7 +50,7 @@ Should work with most mods that don't modify torches, lanterns, campfires, candl
 
 ## 💭 Design Choices
 
-Totally Lit is designed to fit into Minecraft's lore as closely as possible, while providing a more challenging early game experience and encouraging players to use powered, magical, and bio-luminescence light sources.
+Totally Lit is designed to fit into Minecraft's lore as closely as possible, while providing a more challenging early game experience and encouraging players to use powered, magical, and bio-luminescence light sources. Does not replace Minecraft's torches, lanterns, jack o' lanterns, candles, or campfires to maintain maximum compatibility with mods, resourcepacks, and datapacks.
 
 ### 🪨 Stability
 
