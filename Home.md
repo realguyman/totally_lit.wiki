@@ -48,6 +48,14 @@ Should work with most mods that don't modify torches, lanterns, campfires, candl
 
 *Pick one.* No support is provided for launching or otherwise playing with Hardcore Torches and Totally Lit installed.
 
+## 🛣️ Roadmap
+
+- [ ] Finish wiki.
+- [ ] Add events for developers.
+- [ ] Extend inventory behaviours to mobs.
+- [ ] Integrate [Jade tooltips](https://modrinth.com/mod/jade).
+- [ ] Attach to Villager and Allay AI brains to ignite unlit torches, lanterns, jack 'o lanterns, and campfires in a fun way.
+
 ## 💭 Design Choices
 
 Totally Lit is designed to fit into Minecraft's lore as closely as possible, while providing a more challenging early game experience and encouraging players to use powered, magical, and bio-luminescence light sources. Does not replace Minecraft's torches, lanterns, jack o' lanterns, candles, or campfires to maintain maximum compatibility with mods, resourcepacks, and datapacks.
