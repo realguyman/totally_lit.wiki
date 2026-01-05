@@ -20,11 +20,11 @@ Minecraft        | Fabric                          | NeoForge
 ---              | ---                             | ---
 1.21.4           | ✅ Supported                    | 🚫 Unavailable
 1.21.2 - 1.21.3  | ⚠️ Deprecated                   | 🚫 Unavailable
-1.21.1           | ✅ Supported                    | 🚫 Unavailable
+1.21.1           | ❄️ Long-Term Support (LTS)      | 🚫 Unavailable
 1.20.2 - 1.21.0  | ⚠️ Deprecated                   | 🚫 Unavailable
 1.20.1           | ❄️ Long-Term Support (LTS)      | 🚫 Unavailable
 1.19.3 - 1.20.0  | ⚠️ Deprecated                   | 🚫 Unavailable
-1.19.2           | ❄️ Long-Term Support (LTS)      | 🚫 Unavailable
+1.19.2           | ⚠️ Deprecated                   | 🚫 Unavailable
 older            | ⚠️ Deprecated OR 🚫 Unavailable | 🚫 Unavailable
 
 ### ✅ Supported
