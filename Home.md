@@ -18,7 +18,9 @@ Officially available at [CurseForge](https://www.curseforge.com/minecraft/mc-mod
 
 Minecraft        | Fabric                          | NeoForge
 ---              | ---                             | ---
-1.21.11          | ✅ Supported                    | 🚫 Unavailable
+26.2             | ✅ Supported                    | 🚫 Unavailable
+26.1             | ✅ Supported                    | 🚫 Unavailable
+1.21.11          | ❄️ Long-Term Support (LTS)      | 🚫 Unavailable
 1.21.2 - 1.21.10 | ⚠️ Deprecated                   | 🚫 Unavailable
 1.21.1           | ❄️ Long-Term Support (LTS)      | 🚫 Unavailable
 1.19.2 - 1.21.0  | ⚠️ Deprecated                   | 🚫 Unavailable
