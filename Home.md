@@ -50,9 +50,7 @@ Should work with most mods that don't modify torches, lanterns, campfires, candl
 
 - [ ] Finish wiki.
 - [ ] Add events for developers.
-- [ ] Extend inventory behaviours to mobs.
 - [ ] Integrate [Jade tooltips](https://modrinth.com/mod/jade).
-- [ ] Attach to Villager and Allay AI brains to ignite unlit torches, lanterns, jack 'o lanterns, and campfires in a fun way.
 
 ## 💭 Design Choices
 
