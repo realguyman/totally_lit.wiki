@@ -32,7 +32,7 @@ You can configure how Totally Lit interacts with your world by modifying the pro
 
 If you're not comfortable editing JSON files, don't worry. You can change the settings via the settings page provided when Mod Menu is installed:
 
-<img width="938" height="592" alt="image" src="https://github.com/user-attachments/assets/7f7539ce-b404-4baa-a776-73bcb7ae9221" />
+<img max-width="938" max-height="592" alt="image" src="https://github.com/user-attachments/assets/7f7539ce-b404-4baa-a776-73bcb7ae9221" />
 
 ### Tags
 
